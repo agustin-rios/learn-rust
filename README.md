@@ -56,7 +56,7 @@ cargo fmt          # formatear
 
 | Cap. | Tema | Proyecto | Estado |
 |-----:|------|----------|:------:|
-| 1  | Getting Started | `ch01-hello-cargo` | ⬜ |
+| 1  | Getting Started | `ch01-hello-cargo` | ✅ |
 | 2  | Programming a Guessing Game | `ch02-guessing-game` | ⬜ |
 | 3  | Common Programming Concepts | | ⬜ |
 | 4  | Understanding Ownership | | ⬜ |
